@@ -107,3 +107,10 @@ Your contributions — even small ones — help maintain and improve AppVaultX.
 
     You should have received a copy of the GNU General Public License along
     with AppVaultX. If not, see <http://www.gnu.org/licenses/>.
+
+---
+
+## Band Account
+
+- **Band:** deleti
+- **Instagram:** [@sao.d1](https://www.instagram.com/sao.d1/)
